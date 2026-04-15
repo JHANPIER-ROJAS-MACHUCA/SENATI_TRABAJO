@@ -1,1 +1,1 @@
-<?php echo 'Insertar datos'; ?>
+<?php echo 'Insertar proveedor'; ?>
