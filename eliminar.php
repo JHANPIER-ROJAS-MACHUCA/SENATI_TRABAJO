@@ -1,1 +1,1 @@
-<?php echo 'Eliminar proveedor'; ?>
+<?php echo 'Eliminar cliente'; ?>
