@@ -1,1 +1,1 @@
-<?php echo 'Eliminar categoria'; ?>
+<?php echo 'Eliminar proveedor'; ?>
