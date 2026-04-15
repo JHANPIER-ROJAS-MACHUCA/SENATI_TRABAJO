@@ -1,1 +1,1 @@
-<?php echo 'Tabla cliente'; ?>
+<?php echo 'Lista 1,2,3,4,5'; ?>
