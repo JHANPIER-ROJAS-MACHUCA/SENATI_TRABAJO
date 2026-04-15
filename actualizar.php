@@ -1,1 +1,1 @@
-<?php echo 'Actualizar proveedor'; ?>
+<?php echo 'Actualizar cliente'; ?>
