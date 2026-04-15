@@ -1,1 +1,1 @@
-<?php echo 'Actualizar categoria'; ?>
+<?php echo 'Actualizar proveedor'; ?>
